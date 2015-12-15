@@ -32,4 +32,22 @@ $ docker pull justinbeckwith/nsolid-runtime
 
 ## Containers
 
+To create and run container - Use `docker run`
 
+```
+$ docker run [options] [image] [command] [args]
+
+$ docker run ubuntu echo "Docker is awesome"
+
+```
+
+### Run the `nodebuild` container
+
+```sh
+# Clone the training app
+$ git clone https://github.com/subeeshcbabu/dockertraining.git
+$ cd dockertraining/app
+
+$ docker run -v "$PWD:/src" subeeshcbabu/nodebuild:0.10.40-0.0.1
+
+```
