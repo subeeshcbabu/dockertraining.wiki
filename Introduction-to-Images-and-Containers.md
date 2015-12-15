@@ -12,6 +12,9 @@ $ docker images
 $ docker pull <imagename>:<tag>
 
 $ docker pull node:latest
+
+# To remove a local image
+$ docker rmi <imagename>:<tag>
 ```
 ### Node build image
 
@@ -65,6 +68,9 @@ $ docker stop <id>
 $ docker start <id>
 
 $ docker rm <id> # Removes a container if its not running
+
+# Get terminal access on an existing container for debugging
+$ docker exec -it <id> /bin/bash
 
 ```
 - The main process/command PID will be always 1 inside the container.
