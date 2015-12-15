@@ -48,6 +48,9 @@ $ docker run -i -t ubuntu /bin/bash
 # in the background detached mode
 $ docker run -d ubuntu /bin/bash
 
+# Remove container when it stops
+$ docker run --rm ubuntu echo "Node is awesome!!!"
+
 ```
 
 ### Other commands
@@ -66,6 +69,7 @@ $ docker rm <id> # Removes a container if its not running
 ```
 - The main process/command PID will be always 1 inside the container.
 - Ctrl P + Q to exit the container without exiting the main process.
+
 ### Run the `nodebuild` container
 
 ```sh
