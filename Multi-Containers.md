@@ -4,7 +4,11 @@ Compose is a tool for defining and running multi-container Docker applications. 
 
 https://docs.docker.com/compose/compose-file/
 
+`docker-compose.yml` file - https://github.com/subeeshcbabu/dockertraining/tree/master/app/docker-compose.yml
+
 ```sh
+  $ mv Dockerfile.nodebuild Dockerfile
+
   $ docker-compose up
   $ docker-compose up -d
 
