@@ -37,4 +37,19 @@ $ docker build [options] [path]
 $ docker build -t subeeshcbabu/nodebuild:latest .
 ```
 
+#### Tag the local image
 
+```sh
+$ docker tag <id> <tag>
+$ docker tag <old tag> <new tag>
+```
+
+#### Push the local image to Docker hub
+
+```sh
+# To login
+$ docker login
+
+# To push
+$ docker push <tag>
+```
