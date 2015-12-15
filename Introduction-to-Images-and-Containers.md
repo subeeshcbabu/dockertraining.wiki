@@ -11,7 +11,7 @@ $ docker images
 
 $ docker pull <imagename>:<tag>
 
-$ docker pull ubuntu:latest
+$ docker pull node:latest
 ```
 ### Node build image
 
@@ -37,10 +37,35 @@ To create and run container - Use `docker run`
 ```
 $ docker run [options] [image] [command] [args]
 
-$ docker run ubuntu echo "Docker is awesome"
+$ docker run ubuntu echo "Docker is awesome!!!"
+# Faster for the second run
+$ docker run ubuntu echo "Node is awesome!!!"
+
+# With options
+# with stdin and pseudo terminal
+$ docker run -i -t ubuntu /bin/bash
+
+# in the background detached mode
+$ docker run -d ubuntu /bin/bash
 
 ```
 
+### Other commands
+
+```sh
+$ docker ps # Lists only running containers
+$ docker ps -a # Lists all containers
+$ docker ps -l # Last container started
+
+$ docker logs <id>
+$ docker stop <id>
+$ docker start <id>
+
+$ docker rm <id> # Removes a container if its not running
+
+```
+- The main process/command PID will be always 1 inside the container.
+- Ctrl P + Q to exit the container without exiting the main process.
 ### Run the `nodebuild` container
 
 ```sh
@@ -51,3 +76,5 @@ $ cd dockertraining/app
 $ docker run -v "$PWD:/src" subeeshcbabu/nodebuild:0.10.40-0.0.1
 
 ```
+
+https://docs.docker.com/engine/reference/run/
