@@ -3,18 +3,18 @@
 ## Docker basics
 [Docker Home](https://www.docker.com/)
 
-Container based virtualization technology - Isolated application platform that interacts with the Host OS and OS kernel features.
+**Container based virtualization technology** - Isolated application platform that interacts with the Host OS and OS kernel features.
 
-Containers Vs VMs
+### Containers Vs VMs
 - Containers are lightweight
 - Containers don't need guest OS 
 - Less CPU, RAM and Memory footprint
 - More containers per machine than VMs
 - Portable and fast
 
-Lifecycle of containers -  build, ship and run
+**Lifecycle of containers** -  build, ship and run
 
-`Docker Engine` (or Docker daemon) - or sometimes simply Docker - uses Linux kernel features like Namespace and Control groups to create the isolated environment, that we refer as containers. Basically docker engine is the program that controls the life cycle (build, ship and run) of containers.
+**`Docker Engine`** (or Docker daemon) - or sometimes simply Docker - uses Linux kernel features like Namespace and Control groups to create the isolated environment, that we refer as containers. Basically docker engine is the program that controls the life cycle (build, ship and run) of containers.
 
 ## Docker setup
 
@@ -63,5 +63,7 @@ $ docker-machine rm <name>
 $ docker info
 
 $ docker version
+
+$ docker run hello-world
 ```
 
