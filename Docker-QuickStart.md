@@ -1,4 +1,4 @@
-# Dockerize node.js applications
+# Docker QuickStart
 
 ## Docker basics
 [Docker Home](https://www.docker.com/)
